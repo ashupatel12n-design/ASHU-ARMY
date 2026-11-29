@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Join Ashu Army - Official Website</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #111611;
+            color: #f0f4f0;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #1d2b1a;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid #d4af37;
+        }
+        header h1 {
+            color: #d4af37;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+        nav {
+            background-color: #243321;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #d4af37;
+        }
+        .container {
+            width: 85%;
+            max-width: 900px;
+            margin: 25px auto;
+            background-color: #1a221a;
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid #2f402e;
+        }
+        h2 {
+            color: #d4af37;
+            border-bottom: 1px solid #2f402e;
+            padding-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #3c4f3b;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #263625;
+            color: #d4af37;
+        }
+        .form-row {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="email"], select {
+            width: 98%;
+            padding: 10px;
+            background-color: #111611;
+            border: 1px solid #3c4f3b;
+            color: #ffffff;
+            border-radius: 4px;
+        }
+        .btn {
+            background-color: #d4af37;
+            color: #111611;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #f0c94d;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #1d2b1a;
+            color: #a3b3a2;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>JOIN ASHU ARMY</h1>
+        <p>Unity &bull; Discipline &bull; Strength</p>
+    </header>
+
+    <nav>
+        <a href="#about">About Us</a>
+        <a href="#squads">Squads</a>
+        <a href="#rules">Rules</a>
+        <a href="#join">Join Now</a>
+    </nav>
+
+    <div class="container" id="about">
+        <h2>About Ashu Army</h2>
+        <p>Welcome to the official portal of <b>Ashu Army</b>! We are a fast-growing community of dedicated supporters, gamers, and creators standing together with loyalty and energy.</p>
+    </div>
+
+    <div class="container" id="squads">
+        <h2>Ashu Army Divisions</h2>
+        <table>
+            <tr>
+                <th>Division Name</th>
+                <th>Role</th>
+                <th>Requirement</th>
+            </tr>
+            <tr>
+                <td>Alpha Vanguard</td>
+                <td>Active Community &amp; Live Support</td>
+                <td>Daily Activity</td>
+            </tr>
+            <tr>
+                <td>Bravo Gaming</td>
+                <td>Esports, Custom Rooms &amp; Tournaments</td>
+                <td>Team Player</td>
+            </tr>
+            <tr>
+                <td>Delta Creators</td>
+                <td>Video Edits, Clips &amp; Social Media</td>
+                <td>Creative Skills</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="container" id="rules">
+        <h2>Code of Conduct</h2>
+        <ul>
+            <li>Respect all Ashu Army members and leaders.</li>
+            <li>Stay active and support community events.</li>
+            <li>No spam, toxicity, or self-promotion without permission.</li>
+        </ul>
+    </div>
+
+    <div class="container" id="join">
+        <h2>Official Membership Form</h2>
+        <form action="#" method="post" onsubmit="alert('Welcome to Ashu Army! Your registration is submitted.'); return false;">
+            <div class="form-row">
+                <label for="fullname">Full Name / Nickname:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-row">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-row">
+                <label for="division">Select Division:</label>
+                <select id="division" name="division">
+                    <option value="alpha">Alpha Vanguard</option>
+                    <option value="bravo">Bravo Gaming</option>
+                    <option value="delta">Delta Creators</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label>Gender:</label>
+                <input type="radio" name="gender" value="male" checked> Male
+                <input type="radio" name="gender" value="female"> Female
+                <input type="radio" name="gender" value="other"> Other
+            </div>
+
+            <button type="submit" class="btn">Join Ashu Army</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Ashu Army Official Website | Designed in HTML &amp; CSS</p>
+    </footer>
+
+</body>
+</html>
